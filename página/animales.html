@@ -1,0 +1,176 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Categoría 1</title> 
+    
+    <link rel="stylesheet" href="pagina.css"> 
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #eceaea; /* Color de fondo general */
+            margin: 0; /* Elimina márgenes por defecto */
+            padding: 30px;
+            text-align: center;
+        }
+
+        /* Título principal */
+        h2 {
+            color: #444; 
+            margin-bottom: 10px; /* Espacio inferior */
+        }
+
+        /* Párrafo descriptivo*/
+        .page-content p {
+            color: #555; /* Color del texto */
+            font-size: 18px; /* Tamaño del texto */
+            margin-bottom: 20px; /* Espacio del parrafo a la lista*/
+        }
+
+        /* ======== LISTA ORDENADA  ======== */
+         ul {
+            list-style: none; /* Quita los puntos de lista */
+            padding: 0; /* Elimina el espacio interno */
+            display: flex; /* Usa diseño flexible */
+            flex-wrap: wrap; /* Permite que los cuadros se pongan en orden */
+            justify-content: center; /* Centra los elementos horizontalmente */
+            gap: 15px; /* Espacio entre los cuadros */
+        }
+       
+
+        /* Cada cuadro <li> de la lista */
+        ul li {
+            background-color: rgb(180, 177, 172); /* Fondo gris claro */
+            border-radius: 10px; /* Bordes redondeados */
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Sombra suave */
+            padding: 12px 20px; /* Espaciado interno */
+            min-width: 180px; /* Ancho mínimo */
+            transition: transform 0.3s, box-shadow 0.3s; /* Efecto suave al pasar el mouse */
+            position: relative; /* Permite posicionar elementos hijos */
+        }
+
+        /* Efecto visual cuando el usuario pasa el cursor */
+        ul li:hover {
+            transform: scale(1.05); /* Aumenta ligeramente el tamaño */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Aumenta la sombra */
+        }
+
+        /* ======== ESTILO PARA LAS PALABRAS DE ANIMALES ======== */
+        .animal {
+            color: #0077cc; /* Color del texto de los nombres de animales */
+            cursor: pointer; /* Cambia el cursor a mano indicando que es clickeable */
+            transition: color 0.3s; /* Transición suave en el color */
+        }
+
+        .animal:hover {
+            text-decoration: underline; /* Subraya al pasar el mouse */
+            color: #005999; /* Oscurece el color */
+        }
+
+        /* ======== CONTENEDOR DE IMÁGENES ======== */
+        .imagen-animal {
+            margin-top: 10px; /* Espacio entre el texto y la imagen */
+        }
+
+        .imagen-animal img {
+            width: 150px; /* Ancho fijo de la imagen */
+            height: 150px; /* Alto fijo de la imagen */
+            object-fit: cover; /* Recorta la imagen sin deformarla */
+            border-radius: 10px; /* Bordes redondeados */
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2); /* Sombra */
+            transition: transform 0.3s; /* Animación al pasar el cursor */
+        }
+
+        .imagen-animal img:hover {
+            transform: scale(1.05); /* Aumenta el tamaño ligeramente al pasar el cursor */
+        }
+    </style>
+</head>
+<body>
+    <!-- ======== ENCABEZADO / MENÚ ======== -->
+    <div class="contenedor-menu"> 
+        <div class="main-nav"> 
+            <h2>Animales</h2> 
+            <ul class="main-ul"> <!-- Lista del menú -->
+                <li><a href="pagina.html">Inicio</a></li> 
+            </ul>
+        </div>
+    </div>
+
+    <!-- ======== CONTENIDO PRINCIPAL ======== -->
+    <div class="page-content">
+        <p>Lista de palabras y sus traducciones:</p> <!-- Descripción introductoria -->
+
+        <!-- Lista de animales con sus traducciones -->
+        <ul>
+            <!-- Cada <li> representa una palabra en español y su traducción -->
+            <!-- El atributo data-animal guarda la URL de la imagen asociada -->
+            <li><strong class="animal" data-animal="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/250px-Cat_November_2010-1a.jpg">gato</strong> - misi</li>
+            <li><strong class="animal" data-animal="https://eq2imhfmrcc.exactdn.com/wp-content/uploads/2016/08/golden-retriever.jpg?strip=all&lossy=1&ssl=1">perro</strong> - allqo</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsl2WwfOVyndM0PL7BOJ9fIEdNNJ-1O2Qnkw&s">vaca</strong> - waca</li>
+            <li><strong class="animal" data-animal="https://static.dw.com/image/67511782_605.jpg">serpiente</strong> - katari</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAuDF0XIWJORT8DCQB_dB1xZX6x_9bVJ1WGg&s">hormiga</strong> - sisi</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSz48p_4J0fFz7d3tyHKVNXQ4NOmXjA7-nJQ&s">águila</strong> - anka</li>
+            <li><strong class="animal" data-animal="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUSExIVFRUXFRUWFRUVFRUVFRAVFRUWFhcVFRUYHSggGBolGxYVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGxAQGi0lHSUtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSstLS0tLS0tLf/AABEIAKMBNgMBIgACEQEDEQH/xAAbAAACAwEBAQAAAAAAAAAAAAADBAACBQYBB//EADwQAAEEAAQDBgMGBQQCAwAAAAEAAgMRBBIhMQVBUQYTImFxgRSRoTJCscHR8CNSYnLhB4KS8TOyFiQ0/8QAGQEAAwEBAQAAAAAAAAAAAAAAAAECAwQF/8QAJREAAgICAgICAQUAAAAAAAAAAAECEQMhEjETQQRRIiMyYZGh/9oADAMBAAIRAxEAPwD5O2QtTEeIVsTCkXCiuJVIxNmDEohmWXC6k7DqpaoaDAWn8NChQRp+JqiUigkcCL8OpG5MMkCybEBbAo6Kk2ChylTYGbOxZuJK08U8LIxLlrEBOSReschvCtEwrULGmFMNKDExNyYCZgzOika3+YscG/MilFWBQBQBRhtaeB4XLJoxjj7Jb9ALYcLSiOiaZ2XxVE90dK/L9UvLhZI9HsI9R7qnCS7Q7ByuScr0eV6zZ3qaAYEqLHKsxsqZjek0FGmyVNMlWWyRW79TxA1jKhmZZjsUvY5rS4gajH2vXOS0DkdykRQyJrDyJN6LA5AzSAtKYqJNQleTtTixnPzNoq0Lk3iYknVLUQ3G9ePKDG5EcUgKSKKkj1FSA5fEJBzVpYhhSjmqoElGNTuHKSLqXrJ1bVjNqGRNGdYkWJTLJbWbiA8MTqisxWqzHuQxMlxA6eGe17K5Y+ExCd72wsnGgEsbIs2Qp/Fi9grYLgOJlPggefMtofVaxV9CEcPAXFdjwPsLPMMzh3TBu548R/tZv86W12O7J4rDyid4a1oaQRuaI5fRdHxXtAGt7uMEb25wo3zoLVY0lyn/AEa4sLyMXwOAwXDwKAdJ1cA5/wCjfZXg7TOc+nZSw6ZdwR0NrlcZiC6yXA8zYV+Bx3KDoW6E1y/f5elypylLWkevHDixY3e2dr/8Gwkju9DcuY3Q2BO66fB4WKJobHG0AeSSwWIzaDYV7fuk6xw6fv8AdrtWujyuKscsEbJbE8PikFPYD7K7JERptOxUcJx//TyN1uiOXc1X76LE4f2Nw8Qz4o53fyA00etbr6zKywQvnXamNzHc6v5rKcYr8qNcOOMpUysT4Gf+HCxtrmI2386RcRFDMKnw7T/UG5Xj0cFjYf8AtP8AyWhhpiCAOfna4HlnZ7DwYFGmjG4p2JsF2Ekz8+6fo8eTTs5cROXNJa4FrgaIOhB6ELtOIdumRvc2ONzy00HFwDSRz0FrjuOcYfi5TM8Na4gCmitBtfU+a07W1s8fPHGn+m9CjpEzh3JCk5h1JzGth3pkvScBTAKzaA8e5WjchvUYUUM0YJUfvVnRPR7QkB7PqkJGJ4pWUq0IVtemRRzUN4TArI5RUUTQCOJaFlTJjE4lJ5rKqCokq5qE5qcaxVfGrTABFadhQGMTMbUSYzc4X2YxOJbnjZ4ep0v0SfFOB4jDn+JGQOu4+a+y8AxP/wBDNEBbWWB10SPCe0kGJbklAN6UfwVuCWjZYk13s+PYWyQACSdgNyu97PdhppgHSnu29PvH9F13Cuy2FimMrGCzsOTfTot7ESFoVRwLuRkoinCOy+FgAqMF38x1K2PCNgAPRZEfFG8zZXk+OJGi6VGuh6NT4sLku1OABcZG7O+1X3T1TE/EQ3ms2XiRcfJKeNTVMqGXxu0cjjWkFanZWYsJa1uc6mjVfM7Jmfg4k8TXBvUEX8kni8I2JrqJcaGoOWz7clzLHKL2dUs8ZR0ddwvtEO8yvaGdK29F0zJ/PTkfXZfE+FYyZ4/ityvDiPVt20/LT2X1Tg2JuJoJvSvWls2YI3Gy/wCPmrskpJRyK07/AAlKy6HRxKzTWFwG5FfTquW7dgOaK3321CFxTtPJhpIYYoHymRxDnNaSI2itTpzJHsCeSnbKMDunudVgg3pZ0pTN6KilGSOZwkbjraV7Q8U7iMsYf4jxV82N5n9EtxHtEyEZY/E7ryC5HEYl0ji95JcdyVypUX8j5NrjFgaRGRrwJuBtpNnFYIRJiKJNRwowiWTkIDGKRc6rIaQc6FsAwersCC0JuJqd0BZgTEaGV416kYdyWeEw0qkjE7ELOCXlTTwguYmhC2VRXcvVQzhDiESGVJvbRUa+l2cVRJtxSKz3LMinTDX2snGhDLUdiBEjNKzbGfRP9NuN1eHedCDXoULhHCBFjZifstdbf92v50uK4djjFK2Qcj9F9GxPEWS1Iw7tGb1W2J21fotyTh/KOmwmKs7q3HuIZIjrquXw2PNoPG+Il4pdRSD4XFkgG0V/ET1WJgJ7Z6IpehzMfY1JiS4qMP1NBJNdqPVaQZRB6DZOLsUhh09CkniYy5tA0T7qrpLteZ7apnIcdHsOGa2rNkc+q6zgoLm+H9+aweDxtc7Widz5C6XY4CMjRoIvmKOnkDoFLejoxRY1Bh3dWn8USKIE0TStGJBZOZw0FOaLPmHAqwlB+0CCNj+/VQjdoDxTh76HdEbgkHb1C4z/AFc//NCCdc2tajY7r6E+XTfluvm3+qGJzMZGANTd89EslKLMJSdbPlLmqwYmhAmY8KuVyMRBjE9h2JiPCJgYZQ5CPI0R716I146NZPsBGVxKkTE2zDWifDLRNUMCxiOHUvRGvCxQxWVMlokQVGRphjFa6KDMarliqxEBUCF3xoEjU49LyBUmMSkYojSNUVWB85mYgGIrUfhzas3CLqWRJEmXFCSVt4PBomFwWuy38Jg9Fz5swjMGB0QjhiF0nw1BLPwtrnWQDC+GXRdnNI3DzQvg/JOcLiy5gtsOT80DQ82RJ8Qforl+qVx8vJemno1iC4ZOQ4g81qGRYPfUfNaMU9hZSCS3ZoYQ3IE7O8ddVi4eenj5IzoepTjNrRHFWW+Lp1Hmi4WcatKw8fnHQjp/lZ8XF8rgH2PNZybRq4a0dng8YWSmyGt0smtAB9StdnbyKM5GAeHTU6rj5p2zstpBdWwO9Ln3wNBJAonnzUSm2tOjo+POMVtWfcuD9tIJ/C6mnren+E3xHGASNZd5vECNqAN+vJfBoKtpJIo2DdUvpHAXOkijDj9lznWeTTQq/ZKE5dPZvkeLjzWn9HfSStrro38F887aVJNWpDWgaHYnXal0cE5P3tL+i5niJzyPd1cVPyclRPNk7Od+DTEWFWgIUZsQXC8hNCLcPS9MKdLFUtS5ioT7ledwncqjWJcgoVbAiGJMhitkTUhiBgQ3QrSLEIsRyYUJCFWDUy5irlVKQAA1eAJjKqliuxg3NQnNTLkGQpgAcxRRz1E6YGEcD5KvwdLpDhfJDdhFn5CDHZBS1cJoFPhkWOKlnN2IsSh0iiNVMalCCMYCrCOr9FI2o4arg+MkyvRkvdqkcXLSaxehIWTjJCF7TerNomVipyHWCmuHcVo05KSsB1VIcKTtuuVsurOlEl05pWrFNmbaR4VwFwjJeTZGgSOCxbo5Mr9ro+qUMm9Gco/Rp4uO1h4/Bhw2XQ4gLNlbquiW0VB6Oew7XxGwSCNlq4fiDH6SCnfzAaH1HIrW4dwuOQOztsiqPkQsjjWBbDIA0Ha9VyNpycWO02aEfctOa83kB+q14+JPkAaPC3TS966rkopOX4Lquy0JleG+aqEK0No3ZsW5jGtGlj3pJd4icedUzmjZpofJZb5CuPMnKTMDSbIFbvQsd2JpD+NWfjYG33gXtrFGNTMeJS4MB4uXrXJLvVBMtFjYGmwolhZ7J0VkiPGwGSUKQKheql6rxsZ7a8QXvpeNckoCD2quQ3OUzKqoZ6UB7ExSmRCYjPfGonTEotOaHY6Y1XuU69miG0LhsyFDh1Bh0+0K5jSsDOMKGYloysQQxClsAEcKL3SPHSISFXIdnL8aip19VhYgLpu0DbIXMYiM2vawNvEmbQehWeGiAOa6fs3wUaSOHogcJ4Z3jmE8t12jYg0Bo5Lk+TPjoUpegJjWdNwSJ7g8t1H1WuGo8ca4FNpkpnHcSpriOhpIZwSE/wBoG1I8Hr+Oqxod7Xqxk+KLj0dRwqLf0XN9qdZq6ABdd2ebbXeg/Ncnxpuad/rSyx/lmYL9xl4aMnQL6p2S4e2CLO8AOIsX6LnexXZgzPMjtGA6afaPRdfxVuWo+Q+nkujLJYouRcpUjm8REXOLjzJKWkwq22sBNKdwCvI8pgczNgygfAFdPJhkNuHT81COd+BKYiwxXQNwN7KowqfmGY4w5XrYFtfDqow+uyvzBZl9wisiKZxEZbQ5kgD8z8rTUUKfmEmJNhXvcLRMYQixDzUVZkzQ2V4I1q9yFTuFEcuxWZuRetjTz4lGwpzy2FivdqZU73aG9ijmFiyiI6NRHILB4vHUaRuHYsCwRukZMK7mCa+ieweEtmbmsU2Si4xFEkorHlx0SeLBca56BOYGgDrR+nzQrYi0t7ITGFGxByk/JeSuDQCT6pWOipgIVKKmOxuxB0XkUoy5vuk0TyB6JuxGPxptUufkBJ2Wtx3FB07Gg6a+6z5n+Ijp+K9/4qaxpM0gzd7PSZBbudALoZG+EnnyXM8FxzCA1+hvnzJ0FfNdBxF4DajcNiddiRr7LzPmr9Vi+wmFPVWlxICw8Lx2N0ga45Seu19Adk/j3xiyHWOdakabhcahJPZN6OZ7VYu5AeRGh6rEixGuxTXETnc6Jz6aLcwVV6m6K3+CGCOMuADfu3u5xvfVdjzcIJNFRlSNjs9E5kZDhRdRroK0WFgcD8RiS26zP1PQXutV/FNGtoEucBe5aDfi09NktwbFHCTvaWgudVdQHAOH0IWvwpNylKRUXbPpfDsKyNmRgoN8NeY1tc5xR1yvJ5GvkE/wvige53Npaf8AkN/pfy8lnGRshNtPiJcHHQdfwU/NypxSv2VN2qFBGcgPMmz+SjJKBv8A6RC/U2QBXh6GvNZ3f0111mcdgbofsrzrMnoNNiCSOh09UyHAEAc1mxSOMjQKKs9+VwOt3VIbFZqOxGSxz5Kkdk2CPNJvJcSee+qmHe7Ka5HxHoFHJN0OzQLgbVAcxyt1relkz4m/smrJ+iszEuiaS0+KvkU4SFYaZ/8AEGt1p/uP+EzhJPCOpWdhpRYe7cDM4jbM860Oafw+URg7kHQ/zKoyp0CJNPSr3qqxlvLSbIo/NUxD/FlAoVZPl/lUwDd6rd5opPoAxg1IFnnr0Uw8NuLCD0J/FCAqwEiwNFCaT8szWjIG6BKYeIPeSTTWi3O6DQ/M3QV0NqgDnqj3ao2IeHEuAoch0HIfJKMtzj5aKWiQjndF6pHOGGy8M5W4ij5aqJJMdjziC13Wrd5jqEqzGsoNaNmk79drRXvyt6eemx5LO7hzHlrW8i1vU2R4j1I/JF0qKbKw4f8AjZrIaSNd6zN0Hkn3YchpIPIDL1I/wvI6Zdaju6N6g1uCedaokMIPiJIbpodjyoe4CfP0IAXjwh2hI29aoX9UhxNolc1re8uw0lo8Iceq0sXhc7WEkN8J13vJqK6jKGpd+BkYGSh4bkdsb8Y31AG918lUGrBowIMO6Tw5g9oe2wCWkM+8SD5cweaXxcmIjjyOtrWkkDayfCT+Xuuo4fw/vyWuGUOABoZS3K5rm7dWtb81mcWwgMzg5znlzDka4eFuYOcAef3D6abrohNN/wACo5Th+J/jsLqdbgDfIcyPa1oQ4Z7iaa8El27HOaa3pzRftXujx9n35XS0AT3YFUALaC86DqK0810eF4WfiH2CGMOZpGthxBc06aW5rdeWdxXR56/awRgR8Cl/gkWXF+Zw3DIwHEA1er2h2/8AL5o3EhOY3d22WsuYAxu1AFkEEW12jj51XkOtghlBkL5Cc2ZoAJAzeFzsvSiCB5UeqzMLEXSuJZZAboCLZ4iSTyoivTKsJZXJ3JB7OSxbnNiGHLczrD7y7AN1b7JrD8PcYyWExkAuoi82Uhrm5d7t2mnlzXUcYwrLJIvMC0uvxVVZc29Veps61sk4MHmBOYtAZRI3vMHH3Jr5BZyzrqIeznpOG2GyMNCR2UDV2RwBtrQCSR08qHmWG8NeD3QcCWktc6xky6kvLhegDXEnVbeMa0jIWnK42aIabcK0PL9+iM+Ed2G60bHh0Baz7ubk2+e/RKWS0SB7P4FrnlzqLRbqPUEgWfT/ANl5JD3stkt8Xic4aEg6AN9rJrovcTM7/wATdAB4jWmUjYfOvcpnDlvL7RGUXtQ1087WSmxp+jTjlDYWtjbRfeuxaweE5faxfmkY3hsbXaltDQbjMDXnsCfak1BCWMDg7xRir3BFk2Oldf6ivJ5AADrQo01tAnk0Ac/oLQ5tvZbA920sIe3R2uU72XVQ13JH1Uhja4PDQA0u+10aKAr1IQJ4i8yhpoghoF14NjXQnmfPzTXD8MNA/Y5qaQMoa29XdLINeQKlpPQisURZb8tcmczdkE2ryYUU1xOpo3vloa3XqvMO8uaXDw1eljYGzp1Nge5ryexWB01Bpwuwa7sDw5epJN/NLhY0tCLYxmskFtGy0i3ab1yCXhd3RyuPhd0GlnYXz3H1RsRhyzMGigczjWoq/LyKBHIS7Ifs5cpcR9klthza6Xr1pTxVUJmeX5ZCCymtcPQA2mJ5g85TTAMoIAsk76laWKw9AADQO8vESBT3Hma2HIfVODDuBcDzynQ31NnXX1SkmKjxsYaQdydG3sGtNEke6M1ztHAUA4muRo6GlMIyrlcdLAo70NGMA+bj/c7ovWve4nOK11rXM3+k7UdCplGTaopUQNIc4WCftF3N1kADppdfJFb4q5Hne+nl60jYotLspOS2uAHoLDr8q3S0bib2q6BF2XAa0NdNT81UnUtCCvcyNvi1Owy6Elu+pVIMSNXVQy23+ouOh80jO4vcGkUDmLjYsaAaEcyb9iV5iZiO7rmKzcmkjQhvQfqqYrC/FPc7K0W97y1l6W7bb+UDxE9E53bATG15JY0Bzzr3xGpcW3RG3n0KU4ZhHAl7nAuILI6J/hRO3/3ucdfIHXUL3FQhrmSAAPNWAbGgAquYqx+Sq6VLsYTvB9qrGpIuqHUdQNELORKBRALHGupzNo11oH5oeMxAyuyjwlpdWhy5bDm67kH8EthsaAYydfCG+IknUZiPXU/RQ5tNCKY1hL36/ZLANrpwc4mj18P/AB81EjxOYyEuazNmdYNtNgNaL0utxp5KLo16r/CDq5hm1oVd6+V1pz11SeYlw16guO4B0IB+RTMjtErJtfyCxs3qzUhja3QAAFpIHR2n791eKK2bDQj8b/VIRzAt8Vix7jomsLMcuhrqhCJDH3TXNAvUuaNPs1lJA22tWibdXZzOJs/dNivWwpip78Yqxp/0hxW5nOwbHl+7VJ2tCL4V5YHjqTdef7KTxMFubYBoBt86JpxH+2h7HqmIrF6/9qAhxTTD0efDF3noR5agCx6UtCCHI13U1r/aKaPQan1JQA4jQclSTEOKakrGGY/cmtAfrv7lIwurMCftb1vvtfTXZExBoJDvDqs3MTYRwBeQemgPXqfNVDqIFAZaHka6pUvN3z5lePkoUpX2TYyXBzrk3203I39uiGCS0UNACB/SF7FrSaibl5XafIQlGwOGYan809g8MGkh1XoD5XuArYaHKbGgR5n6X/2pUa6GkLyEZi0jQ9R+CPBH4XAnXketaj6pTEAUHWbvmhvxDwDpVbVzT2nZSaQ3G1rGON28jU8teddVMM6QMZV61elgmgDeqWw0vet135jqn8K8igTtyvT5Kn3YaEYX5SCdDYJ5VV7AbX+i0DiNS824UaFkNrkDR5IfEYg4ituaBMAAGjbp5J26C6G4wHFriNS0g6e2/mhFrS8OGwcDd2PLf96rzDyaV5oghokjS9C6r09ELYDDh4TpWmZw6c/YdAksrdS4W4+EnWstg6DyqvdNyjKz+YGyb39/3zQYXWarn+KTbukNh24dtAjnWlcxWU6/2hBw8dU1+231/fyXjWkZm5j9rMNV7Ndeihv6Arj8NnkJbY52a0zXsdwKsUkZYjHNGKOVrLAG160K61R9U6JCSLPKlTFHnqTYryQ3YmZ80ZskaW43rt0rpzXuIc0UCAAKHyXsz9qFVv19ShmAPS97JH5tBnu219arb3S+Ja0tBd96rANBxBsX5fqj4DYtQC0OdR5H8ERQzOlLwTyFjKPMlB7l73EN5UQ3L4QQd3OJ3NnQDotySESHXlsfRJzt/iF16WTpz0OhT9iaMjh8YaMxDm5nP2A2GUDT2Ki3GAO+6DQrYKJ6AcA0KVc3dRRM0RcjQeiYh2UUVkvsrWoTjjQ0UUQhoWdsV40aL1RAj2EqSbqKLNjBYgpVoUUUkMG4KgC8UTEFg391owheqIRUT2VVc6lFE12MReEWEeL2XqifoldlGtAzUi4cqKIYexvklJxqooiRTD8Nb4StGHZRRUhroU4kdErhHWT6KKKWJ9hcSfwQ4nHKfRRRQwYjLIeqNw9xIJUUSfYkDkOjlbBbe35rxRN9iLYc04+iDH9oqKIj0A9GdPdZ2K3coomhvocw+w9Aoootl0I//9k=">chancho</strong> - khuchi</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQajrGAjEXT8NxG6LP12VviFSaehla5XVGFQ&s">gallina</strong> - wallpa</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN0aZ8EvdMfaSpc3MHAb_ZAINhZCkR-ylOq9w5cd8AkSeZbzTB5KtSASKRj1NzgBuBMXw&usqp=CAU">gallo</strong> - kanka</li>
+            <li><strong class="animal" data-animal="https://static.wikia.nocookie.net/reinoanimalia/images/1/16/Zorro_rojo_3.png/revision/latest/scale-to-width-down/270?cb=20130423221137&path-prefix=es">zorro</strong> - atuq</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWevR1idCsbFcWLklCllwbmv-eQ06h0Te-6A&s">cuy</strong> - quwi</li> 
+            <li><strong class="animal" data-animal="https://avinews.com/wp-content/uploads/2022/05/productores-peruanos-IGV-POLLO.jpg">pollo</strong> - chiwchi</li> 
+            <li><strong class="animal" data-animal="https://misanimales.com/wp-content/uploads/2019/02/oveja-caracteristicas.jpg">oveja</strong> - uwiha</li> 
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy5b4kGomBSMdvrulID7xUrHhW2vqu6KHdzG79v_d5rQUZEvRnW77PwwgATTbAWwhKv3s&usqp=CAU">ratón</strong> - juk'ucha</li> 
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ19xojUxN9FNjO0lpj2HkKsoIB8M9R5iAWpg&s">oso</strong> - jukumari</li> 
+            <li><strong class="animal" data-animal="https://cdn0.ecologiaverde.com/es/posts/7/4/5/caracoles_terrestres_que_son_caracteristicas_y_tipos_4547_orig.jpg">caracol</strong> - churu</li>  
+            <li><strong class="animal" data-animal="https://concepto.de/wp-content/uploads/2020/05/abejas-importancia-polinizacion-e1588295836522.jpg">abeja</strong> - wirapa</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuvEZJm5Z6kG_75s-AMcDLpyYtqooz2ZbDDQ&s">burro</strong> - asnu</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS33vf_pa0XP1gj2oS7NqbVZT4cYt1unk58IQ&s">elefante</strong> - hatun asnu</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHAotc428Utm0vswligg3j6aSxzta5qrzIrA&s">caballo</strong> - uywa</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWP4vy_EOYJVDqCaNuLw6WQOlFnnFLhBr_lA&s">alpaca</strong> - paqocha</li>
+            <li><strong class="animal" data-animal="https://img.freepik.com/foto-gratis/ciervo-rojo-habitat-natural-rotacion-ciervo-vida-silvestre-europea_475641-943.jpg?semt=ais_hybrid&w=740&q=80">venado</strong> - taruka</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsTYfb26k3YogY9Tsif1soLNu1HZXg3H338g&s">ganso</strong> - wachwa</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRcbwIWKkqM_Fx_T3S1nJKoausiun-z-HGoA&s">paloma</strong> - urpi</li>
+            <li><strong class="animal" data-animal="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Amazona_auropalliata_-Roatan_Tropical_Butterfly_Garden-8a.jpg/250px-Amazona_auropalliata_-Roatan_Tropical_Butterfly_Garden-8a.jpg">loro</strong> - wiqru</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTE6YdvBO8jvtsqqeQDerEiZwUVSJX5kKPYA&s">búho</strong> - tuku</li>
+            <li><strong class="animal" data-animal="https://www.anipedia.net/imagenes/tortuga-rusa.jpg">tortuga</strong> - charapa</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWqSmZf7CbshgTqe3jPY0H5-Soqc4qCwwflQ&s">ciervo</strong> - luychu</li>
+            <li><strong class="animal" data-animal="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaNdcyhQKPN9JSLmtFBG8_YlxiPGqSpIOuuQ&s">escarabajo</strong> - akatanqa</li>
+
+            
+        </ul>
+    </div>
+
+    <!-- ======== SCRIPT JAVASCRIPT ======== -->
+    <script>
+        // Selecciona todos los elementos con la clase 'animal'
+        const animales = document.querySelectorAll('.animal');
+
+        // Recorre cada elemento (cada nombre de animal)
+        animales.forEach(animal => {
+            // Añade un evento de clic a cada palabra
+            animal.addEventListener('click', () => {
+                const rutaImagen = animal.getAttribute('data-animal'); // Obtiene la URL de la imagen
+                const li = animal.closest('li'); // Encuentra el <li> al que pertenece
+
+                // Verifica si ya hay una imagen mostrada para ese animal
+                const imagenExistente = li.querySelector('.imagen-animal');
+                if (imagenExistente) {
+                    imagenExistente.remove(); // Si existe, la elimina (función toggle)
+                    return; // Sale de la función
+                }
+
+                // Si no hay imagen, crea un nuevo contenedor <div>
+                const contenedorImg = document.createElement('div');
+                contenedorImg.classList.add('imagen-animal'); // Asigna la clase CSS
+
+                // Inserta el elemento <img> dentro del contenedor con la ruta de la imagen
+                contenedorImg.innerHTML = `<img src="${rutaImagen}" alt="${animal.textContent}">`;
+
+                // Agrega la imagen al elemento <li> correspondiente
+                li.appendChild(contenedorImg);
+            });
+        });
+    </script>
+</body>
+</html>

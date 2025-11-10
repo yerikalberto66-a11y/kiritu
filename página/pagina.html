@@ -1,0 +1,50 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Página para el Aprendizaje del idioma Quechua</title> 
+    <link rel="stylesheet" href="pagina.css">
+</head>
+
+<body>
+    <div class="page-content">
+        <h1>Bienvenidos al diccionario digital</h1> 
+        <h3>Traductor de Español - Quechua</h3>
+        <!--espacio para buscar-->
+        <input 
+            type="text"         
+            id="buscar"       
+            placeholder="Escribe una palabra"> 
+        <button id="boton">Traducir</button> <!-- Al hacer clic ejecutará la función del traductor -->
+
+        <!-- donde se mostrará el resultado de la traducción -->
+        <div id="resultado"></div>
+        <p>Aquí encontrarás palabras en quechua</p>
+        <p>Por favor escriba los numeros de manera literal</p>
+    </div>
+    <div class="contenedor-menu"> 
+        <nav class="main-nav">
+            <h2>Seleccione la categoría:</h2> 
+
+            <ul class="main-ul"> <!-- Lista no ordenada con los enlaces a las categorías -->
+                <li>
+                    <a href="animales.html" class="category-link">Animales</a> <!-- Enlace a la página de animales -->
+                </li>
+                <li>
+                    <a href="numeros.html" class="category-link">Números</a> 
+                </li>
+                <li>
+                    <a href="objetos.html" class="category-link">Objetos</a> 
+                </li>
+                <li>
+                    <a href="colores.html" class="category-link">Colores</a> 
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- ======== SCRIPT EXTERNO ======== -->
+    <script src="traductor.js"></script> <!-- Enlace al archivo JavaScript-->
+</body>
+</html>

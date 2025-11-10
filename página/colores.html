@@ -1,0 +1,157 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categoría 3 - Colores</title>
+    
+    <link rel="stylesheet" href="pagina.css"> 
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif; 
+            background-color: #eceaea; 
+            margin: 0; /* Elimina el margen exterior por defecto del navegador */
+            padding: 30px; 
+            text-align: center; 
+        }
+
+        /*  TÍTULO PRINCIPAL  */
+        h2 {
+            color: #444; 
+            margin-bottom: 10px; /* Espacio inferior*/
+        }
+
+        /* ==== PÁRRAFO DESCRIPTIVO ==== */
+        .page-content p {
+            color: #333; /* Color del texto */
+            font-size: 18px; /* Tamaño de la fuente */
+            margin-bottom: 20px; /* Espacio inferior */
+        }
+
+        /* ==== LISTA DE COLORES ==== */
+        ul {
+            list-style: none; /* Quita los puntos de lista */
+            padding: 0; /* Elimina el espacio interno */
+            display: flex; /* Aplica diseño flexible (flexbox) */
+            flex-wrap: wrap; /* Permite que los elementos pasen a la siguiente línea si no caben */
+            justify-content: center; /* Centra horizontalmente los elementos */
+            gap: 15px; /* Espaciado entre los elementos de la lista */
+        }
+
+        /* ==== CADA ELEMENTO DE LA LISTA (<li>) ==== */
+        ul li {
+            background-color: rgb(180, 177, 172); /* Color de fondo gris claro */
+            border-radius: 10px; /* Bordes redondeados */
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Sombra para dar relieve */
+            padding: 12px 20px; /* Espaciado interno */
+            min-width: 180px; /* Ancho mínimo de cada recuadro */
+            transition: transform 0.3s, box-shadow 0.3s; /* Efectos suaves de movimiento y sombra al pasar el mouse */
+            position: relative; /* Permite posicionar elementos hijos de forma relativa */
+        }
+
+        /* ==== EFECTO VISUAL AL PASAR EL CURSOR SOBRE CADA <li> ==== */
+        ul li:hover {
+            transform: scale(1.05); /* Aumenta ligeramente el tamaño */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada */
+        }
+
+        /* ==== ESTILO PARA LAS PALABRAS DE COLOR ==== */
+        .color {
+            color: #0077cc; /* Azul medio para resaltar el texto */
+            cursor: pointer; /* Cambia el cursor a una mano para indicar que se puede hacer clic */
+            transition: color 0.3s; /* Transición suave al cambiar de color */
+        }
+
+        .color:hover {
+            text-decoration: underline; /* Subraya el texto al pasar el mouse */
+            color: #005999; /* Cambia a un tono más oscuro de azul */
+        }
+
+        /* ==== CONTENEDOR DE LA IMAGEN DEL COLOR ==== */
+        .imagen-color {
+            margin-top: 10px; /* Espacio entre el texto del color y la imagen mostrada */
+        }
+
+        /* ==== ESTILO DE LA IMAGEN QUE SE MUESTRA AL HACER CLIC ==== */
+        .imagen-color img {
+            width: 150px;        /* Ancho fijo de la imagen */
+            height: 150px;       /* Alto fijo de la imagen */
+            object-fit: cover;   /* Ajusta la imagen recortándola sin deformarla */
+            border-radius: 10px; /* Bordes redondeados en la imagen */
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2); /* Sombra alrededor de la imagen */
+            transition: transform 0.3s; /* Animación suave al pasar el mouse sobre la imagen */
+        }
+
+        .imagen-color img:hover {
+            transform: scale(1.05); /* Aumenta ligeramente la imagen cuando se pasa el cursor */
+        }
+    </style>
+</head>
+<body>
+    <!-- ====== ENCABEZADO / MENÚ SUPERIOR ====== -->
+    <div class="contenedor-menu">
+        <div class="main-nav"> 
+            <h2>Colores</h2> 
+            <ul class="main-ul"> <!-- Lista de navegación -->
+                <li><a href="pagina.html">Inicio</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ====== CONTENIDO PRINCIPAL DE LA PÁGINA ====== -->
+    <div class="page-content"> <!-- Contenedor general del contenido -->
+        <p>Lista de colores y sus traducciones:</p>
+
+        <!-- ====== LISTA DE COLORES CON SU TRADUCCIÓN ====== -->
+        <ul>
+            <!-- Cada elemento de la lista contiene un color en español y su traducción -->
+            <!-- El atributo data-color guarda la URL de la imagen que se mostrará al hacer clic -->
+            <li><strong class="color" data-color="https://h6a8m2f3.delivery.rocketcdn.me/wp-content/uploads/2023/06/AdobeStock_393499559-720x400-1.webp">azul</strong> - anqas</li>
+            <li><strong class="color" data-color="https://blog.publiprinters.com/wp-content/uploads/Publiprinters-blog-significado-color-amarillo.jpg">amarillo</strong> - q'ellu</li>
+            <li><strong class="color" data-color="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRigtKeM3VtbF-bsQ16e1NlcJ0bwIKZu2dLeA&s">blanco</strong> - yuraq</li>
+            <li><strong class="color" data-color="https://img.freepik.com/foto-gratis/fondo-textura-acuarela-azul_24972-148.jpg?semt=ais_hybrid&w=740&q=80">celeste</strong> - qamya anqas</li>
+            <li><strong class="color" data-color="https://img.freepik.com/foto-gratis/pared-hormigon-marron-vector-aranazos_53876-143109.jpg?semt=ais_hybrid&w=740&q=80">marrón</strong> - ch'unpi</li>
+            <li><strong class="color" data-color="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHm9lumLO9UhAf8eNCUbgusn12WF_J2VNTPw&s">morado</strong> - kulli</li>
+            <li><strong class="color" data-color="https://mejorconsalud.as.com/wp-content/uploads/2021/12/cielo-estrellado-negro.jpg">negro</strong> - yana</li>
+            <li><strong class="color" data-color="https://okdiario.com/metabolic/wp-content/uploads/2024/09/tulipanes-naranjas.jpg">naranja</strong> - qillu puka</li>
+            <li><strong class="color" data-color="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ZHTzX3oA_pAsfb2__1cxHurdiClp8qLH4g&s">gris</strong> - uqi</li>
+            <li><strong class="color" data-color="https://img.freepik.com/foto-gratis/tarjeta-plantilla-informe-papel-suave_1258-167.jpg?semt=ais_hybrid&w=740&q=80">rojo</strong> - puka</li>
+            <li><strong class="color" data-color="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRujISf-PIFSgveUuR9uW77xaqwEdS3RsG26g&s">verde</strong> - qumir</li>
+            <li><strong class="color" data-color="https://images.unsplash.com/photo-1629197520635-16570fbd0bb3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Zm9uZG8lMjB2ZXJkZSUyMG9zY3Vyb3xlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000">verde oscuro</strong> - yana qumir</li>
+            <li><strong class="color" data-color="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjW04wmWR68I0I2b4N8OXYOfl1hKrl8cjFWw&s">rosad </strong> - llankha</li>
+        </ul>
+    </div>
+
+    <!-- ====== JAVASCRIPT: INTERACCIÓN CON EL USUARIO ====== -->
+    <script>
+        // Selecciona todos los elementos que tienen la clase 'color' (las palabras clickeables)
+        const colores = document.querySelectorAll('.color');
+
+        // Recorre cada elemento <strong class="color">
+        colores.forEach(color => {
+            // Asigna un evento al hacer clic en cada palabra de color
+            color.addEventListener('click', () => {
+                const rutaImagen = color.getAttribute('data-color'); // Obtiene la URL almacenada en data-color
+                const li = color.closest('li'); // Localiza el <li> donde se encuentra esa palabra
+
+                // Verifica si ya hay una imagen visible debajo del color
+                const imagenExistente = li.querySelector('.imagen-color');
+                if (imagenExistente) {
+                    imagenExistente.remove(); // Si ya existe, la elimina (efecto de "ocultar/mostrar")
+                    return; // Detiene la ejecución del resto del código
+                }
+
+                // Si no hay imagen, se crea dinámicamente un nuevo contenedor <div>
+                const contenedorImg = document.createElement('div');
+                contenedorImg.classList.add('imagen-color'); // Se le asigna una clase para aplicar el estilo CSS
+
+                // Inserta una etiqueta <img> dentro del contenedor con la URL y texto alternativo
+                contenedorImg.innerHTML = `<img src="${rutaImagen}" alt="${color.textContent}">`;
+
+                // Finalmente, se añade la imagen al final del <li> correspondiente
+                li.appendChild(contenedorImg);
+            });
+        });
+    </script>
+</body>
+</html>

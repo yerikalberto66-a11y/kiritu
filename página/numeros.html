@@ -1,0 +1,192 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categoría 4 - Números</title> 
+    <link rel="stylesheet" href="pagina.css"> 
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif; 
+            background-color: #eceaea; 
+            margin: 0; /* Elimina el margen exterior por defecto */
+            padding: 30px; 
+            text-align: center; 
+        }
+
+        
+        h2 {
+            color: #333; 
+            margin-bottom: 10px; /* Espacio inferior para separar del contenido siguiente */
+        }
+
+        /* ======== PÁRRAFO DESCRIPTIVO ======== */
+        .page-content p {
+            color: #555; /* Color del texto */
+            font-size: 18px; /* Tamaño de fuente */
+            margin-bottom: 20px; /* Espacio inferior */
+        }
+
+        /* ======== LISTA DE NÚMEROS ======== */
+        ul {
+            list-style: none; /* Quita los puntos o números por defecto */
+            padding: 0; /* Elimina el espacio interno */
+            display: flex; /* Aplica un diseño flexible */
+            flex-wrap: wrap; /* Permite que los elementos bajen de línea si no caben */
+            justify-content: center; /* Centra los elementos horizontalmente */
+            gap: 15px; /* Espaciado entre los elementos de la lista */
+        }
+
+        /* ======== ESTILO DE CADA ELEMENTO DE LA LISTA ======== */
+        ul li {
+            background-color: rgb(180, 177, 172); /* Fondo gris claro */
+            border-radius: 10px; /* Bordes redondeados */
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Sombra para dar efecto de relieve */
+            padding: 12px 20px; /* Espaciado interno */
+            min-width: 180px; /* Ancho mínimo del recuadro */
+            transition: transform 0.3s, box-shadow 0.3s; /* Transiciones suaves al pasar el mouse */
+            position: relative; /* Permite posicionar los elementos hijos con respecto al <li> */
+        }
+
+        /* ======== EFECTO AL PASAR EL CURSOR SOBRE CADA ELEMENTO ======== */
+        ul li:hover {
+            transform: scale(1.05); /* Aumenta ligeramente el tamaño */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada */
+        }
+
+        /* ======== ESTILO DEL TEXTO CLICKEABLE (LOS NÚMEROS) ======== */
+        .numero {
+            color: #0077cc; /* Color azul para resaltar el texto */
+            cursor: pointer; /* Muestra un puntero de mano para indicar que se puede hacer clic */
+            transition: color 0.3s; /* Suaviza el cambio de color */
+        }
+
+        .numero:hover {
+            text-decoration: underline; /* Subraya el texto al pasar el cursor */
+            color: #005999; /* Cambia el color a un tono azul más oscuro */
+        }
+
+        /* ======== CONTENEDOR DE LA IMAGEN DEL NÚMERO ======== */
+        .imagen-numero {
+            margin-top: 10px; /* Espacio entre el texto y la imagen */
+        }
+
+        /* ======== ESTILO DE LA IMAGEN QUE SE MUESTRA AL HACER CLIC ======== */
+        .imagen-numero img {
+            width: 150px;        /* Ancho fijo */
+            height: 150px;       /* Alto fijo */
+            object-fit: cover;   /* Ajusta la imagen sin deformarla, recortando si es necesario */
+            border-radius: 10px; /* Bordes redondeados */
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2); /* Sombra suave debajo de la imagen */
+            transition: transform 0.3s; /* Animación suave al pasar el mouse */
+        }
+
+        .imagen-numero img:hover {
+            transform: scale(1.05); /* Aumenta el tamaño al pasar el cursor sobre la imagen */
+        }
+    </style>
+</head>
+<body>
+    <!-- ======== MENÚ SUPERIOR ======== -->
+    <div class="contenedor-menu"> <!-- Contenedor del menú general -->
+        <div class="main-nav"> <!-- Sección principal de navegación -->
+            <h2>Números</h2> <!-- Título principal de la categoría -->
+            <ul class="main-ul"> <!-- Lista de navegación -->
+                <li><a href="pagina.html">Inicio</a></li> <!-- Enlace para volver a la página principal -->
+            </ul>
+        </div>
+    </div>
+
+    <!-- ======== CONTENIDO PRINCIPAL ======== -->
+    <div class="page-content">
+        <p>Lista de números y sus traducciones:</p> 
+        <ul>
+            <!-- Cada elemento de la lista (<li>) representa un número en español con su traducción en quechua -->
+            <!-- El atributo "data-numero" contiene la URL de la imagen del número -->
+            <li><strong class="numero" data-numero="https://c0.klipartz.com/pngpicture/789/893/gratis-png-purpura-numero-1-numero-numero-uno-thumbnail.png">uno</strong> - juk</li>
+            <li><strong class="numero" data-numero="https://png.pngtree.com/png-clipart/20210118/ourmid/pngtree-3d-metallic-number-two-png-image_2765050.jpg">dos</strong> - iskay</li>
+            <li><strong class="numero" data-numero="https://png.pngtree.com/png-vector/20250205/ourmid/pngtree-gold-number-3-design-png-image_15390782.png">tres</strong> - kimsa</li>
+            <li><strong class="numero" data-numero="https://static8.depositphotos.com/1338574/829/i/450/depositphotos_8293024-stock-photo-the-number-4-in-gold.jpg">cuatro</strong> - tawa</li>
+            <li><strong class="numero" data-numero="https://img.freepik.com/fotos-premium/ilustracion-simbolo-oro-foto-alta-calidad_417879-8.jpg?semt=ais_hybrid&w=740&q=80">cinco</strong> - phichqa</li>
+            <li><strong class="numero" data-numero="https://www.shutterstock.com/image-vector/number-six-water-written-numeral-260nw-87313189.jpg">seis</strong> - suqta</li>
+            <li><strong class="numero" data-numero="https://www.clarin.com/2023/01/04/fawnQYmXv_720x0__1.jpg">siete</strong> - qanchis</li>
+            <li><strong class="numero" data-numero="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtg_Jr2PBSs5AI2hihqK3ZseFKzkc1dYkrOw&s">ocho</strong> - pusaq</li>
+            <li><strong class="numero" data-numero="https://www.shutterstock.com/image-vector/vector-number-9-countdown-nine-260nw-2294444665.jpg">nueve</strong> - jisq’un</li>
+            <li><strong class="numero" data-numero="https://www.shutterstock.com/image-vector/retro-style-number-ten-vector-260nw-2272972263.jpg">diez</strong> - chunka</li>
+            <li><strong class="numero" data-numero="https://www.shutterstock.com/image-illustration/number-eleven-yellow-green-gradient-260nw-2315758711.jpg">once</strong> - chunka jukniyuq</li>
+            <li><strong class="numero" data-numero="https://png.pngtree.com/png-clipart/20210307/ourlarge/pngtree-3d-goldne-number-twelve-transparent-background-png-clipart-png-image_3015945.jpg">doce</strong> - chunka iskayniyuq</li>
+            <li><strong class="numero" data-numero="https://www.shutterstock.com/image-vector/number-thirteen-square-pattern-vector-260nw-2067931466.jpg">trece</strong> - chunka kimsayuq</li>
+            <li><strong class="numero" data-numero="https://www.shutterstock.com/image-vector/purple-number-14-vector-illustration-600nw-2464359337.jpg">catorce</strong> - chunka tawayuq</li>
+            <li><strong class="numero" data-numero="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRixqKbg_8j3vThy8Uv5u7epNwEsPWeSPf_Gw&s">quince</strong> - chunka phichqayuq</li>
+            <li><strong class="numero" data-numero="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdvE1H7GPOT-XlyeVddXJLpo85V_CMgtpPRQ&s">dieciséis</strong> - chunka suqtayuq</li>
+            <li><strong class="numero" data-numero="https://image.spreadshirtmedia.net/image-server/v1/products/T1459A839PA4459PT28X0Y0D176184165W10000H9976/views/1,width=550,height=550,appearanceId=839,backgroundColor=F2F2F2/17-the-number-17-variant-for-bright-products-sticker.jpg">diecisiete</strong> - chunka qanchisniyuq</li>
+            <li><strong class="numero" data-numero="https://cdn-icons-png.freepik.com/512/9540/9540857.png">dieciocho</strong> - chunka pusaqniyuq</li>
+            <li><strong class="numero" data-numero="https://png.pngtree.com/png-vector/20240528/ourmid/pngtree-golden-colour-number-19-png-image_12541012.png">diecinueve</strong> - chunka jisq’unniyuq</li>
+            <li><strong class="numero" data-numero="https://png.pngtree.com/png-clipart/20210407/ourlarge/pngtree-number-20-png-image_3165999.jpg">veinte</strong> - iskay chunka</li>
+            <li><strong class="numero" data-numero="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.flaticon.es%2Ficono-gratis%2Fnumero-21_9929131&psig=AOvVaw1K9qXLwkKOaPEfUvuvpbMe&ust=1762816174414000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCLDV2pCY5pADFQAAAAAdAAAAABAE">veintiuno</strong> - iskay chunka jukniyuq</li>
+            <li><strong class="numero" data-numero="https://img.freepik.com/vector-gratis/diseno-logotipo-degradado-colorido-numero-22_474888-2607.jpg?semt=ais_hybrid&w=740&q=80">veintidós</strong> - iskay chunka iskayniyuq</li>
+            <li><strong class="numero" data-numero="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDSUHj4A_uyVHpQX_cc5VNwKVhv9x6LypbvQ&s">veintitrés</strong> - iskay chunka kimsayuq</li>
+            <li><strong class="numero" data-numero="https://i.pinimg.com/736x/69/a8/ca/69a8cad0d9f771f35fbebd85ac743e3e.jpg">veinticuatro</strong> - iskay chunka tawayuq</li>
+            <li><strong class="numero" data-numero="https://www.shutterstock.com/image-illustration/number-25-260nw-258269492.jpg">veinticinco</strong> - iskay chunka phichqayuq</li>
+            <li><strong class="numero" data-numero="https://www.shutterstock.com/image-illustration/blue-number-26-3d-illustration-260nw-2514743699.jpg">veintiséis</strong> - iskay chunka suqtayuq</li>
+            <li><strong class="numero" data-numero="https://png.pngtree.com/png-vector/20240528/ourmid/pngtree-golden-colour-number-27-png-image_12541049.png">veintisiete</strong> - iskay chunka qanchisniyuq</li>
+            <li><strong class="numero" data-numero="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7gnAIbLzia5FmatG4NtLrD35Y4PPr7sOLcA&s">veintiocho</strong> - iskay chunka pusaqniyuq</li>
+            <li><strong class="numero" data-numero="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLy4ME8QGJnm2iphiPhyXo99_tnmvEj1b_w&s">veintinueve</strong> - iskay chunka jisq’unniyuq</li>
+            <li><strong class="numero" data-numero="https://cdn-icons-png.flaticon.com/512/9929/9929223.png">treinta</strong> - kimsa chunka</li>
+            <li><strong class="numero" data-numero="https://png.pngtree.com/png-vector/20240528/ourlarge/pngtree-golden-colour-number-31-png-image_12541054.png">treinta y uno</strong> - kimsa chunka jukniyuq</li>
+            <li><strong class="numero" data-numero="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz1n1nmQeJpG5aMO56wlJRiMEAJ3DKTmxUVw&s">treinta y dos</strong> - kimsa chunka iskayniyuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/33_numeral.svg/512px-33_numeral.svg.png">treinta y tres</strong> - kimsa chunka kimsayuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/34_numeral.svg/512px-34_numeral.svg.png">treinta y cuatro</strong> - kimsa chunka tawayuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/35_numeral.svg/512px-35_numeral.svg.png">treinta y cinco</strong> - kimsa chunka phichqayuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/36_numeral.svg/512px-36_numeral.svg.png">treinta y seis</strong> - kimsa chunka suqtayuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/37_numeral.svg/512px-37_numeral.svg.png">treinta y siete</strong> - kimsa chunka qanchisniyuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/38_numeral.svg/512px-38_numeral.svg.png">treinta y ocho</strong> - kimsa chunka pusaqniyuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/39_numeral.svg/512px-39_numeral.svg.png">treinta y nueve</strong> - kimsa chunka jisq’unniyuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/40_numeral.svg/512px-40_numeral.svg.png">cuarenta</strong> - tawa chunka</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/41_numeral.svg/512px-41_numeral.svg.png">cuarenta y uno</strong> - tawa chunka jukniyuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/42_numeral.svg/512px-42_numeral.svg.png">cuarenta y dos</strong> - tawa chunka iskayniyuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/43_numeral.svg/512px-43_numeral.svg.png">cuarenta y tres</strong> - tawa chunka kimsayuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/44_numeral.svg/512px-44_numeral.svg.png">cuarenta y cuatro</strong> - tawa chunka tawayuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/45_numeral.svg/512px-45_numeral.svg.png">cuarenta y cinco</strong> - tawa chunka phichqayuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/46_numeral.svg/512px-46_numeral.svg.png">cuarenta y seis</strong> - tawa chunka suqtayuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/47_numeral.svg/512px-47_numeral.svg.png">cuarenta y siete</strong> - tawa chunka qanchisniyuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/48_numeral.svg/512px-48_numeral.svg.png">cuarenta y ocho</strong> - tawa chunka pusaqniyuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/49_numeral.svg/512px-49_numeral.svg.png">cuarenta y nueve</strong> - tawa chunka jisq’unniyuq</li>
+            <li><strong class="numero" data-numero="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/50_numeral.svg/512px-50_numeral.svg.png">cincuenta</strong> - phichqa chunka</li>
+
+        </ul>
+    </div>
+
+    <!-- ======== SCRIPT JAVASCRIPT ======== -->
+    <script>
+        // Selecciona todos los elementos con la clase 'numero'
+        const numeros = document.querySelectorAll('.numero');
+
+        // Recorre cada elemento y le añade un evento al hacer clic
+        numeros.forEach(numero => {
+            numero.addEventListener('click', () => {
+                const rutaImagen = numero.getAttribute('data-numero'); // Obtiene la URL guardada en el atributo data-numero
+                const li = numero.closest('li'); // Encuentra el <li> al que pertenece ese número
+
+                // Si ya hay una imagen mostrada, la elimina (para alternar mostrar/ocultar)
+                const imagenExistente = li.querySelector('.imagen-numero');
+                if (imagenExistente) {
+                    imagenExistente.remove(); // Elimina la imagen actual
+                    return; // Sale de la función (efecto "toggle")
+                }
+
+                // Si no hay imagen, crea un nuevo elemento <div> contenedor
+                const contenedorImg = document.createElement('div');
+                contenedorImg.classList.add('imagen-numero'); // Le añade la clase para aplicar el estilo CSS
+
+                // Inserta la etiqueta <img> con la URL del número y texto alternativo
+                contenedorImg.innerHTML = `<img src="${rutaImagen}" alt="${numero.textContent}">`;
+
+                // Agrega el contenedor con la imagen dentro del <li> correspondiente
+                li.appendChild(contenedorImg);
+            });
+        });
+    </script>
+</body>
+</html>

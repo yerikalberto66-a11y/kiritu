@@ -1,0 +1,39 @@
+body, html{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXv9WbProVibDormmF_yIdcNJFXwFJcdhuVw&s) center center;
+    background-size: cover;
+    color: rgb(15, 15, 15); /*color de letra de "bienvenidos"*/
+}
+.contenedor{
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(98, 166, 235);  /*color del cuadro de "bienvenidos" */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    height: 100px;
+    width: 500px;
+    align-content: center;
+    width: fit-content;
+    margin: 20px;
+}
+
+.boton-redireccion{
+    background-color: rgb(209, 31, 31);
+    color: aliceblue;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-decoration: none; /*quita el subrayado de los enlaces*/
+    transition: background-color 0.3s;
+}
+
+.boton-redireccion:hover{
+    background-color: rgb(red, rgb(52, 201, 52), blue);
+
+}
